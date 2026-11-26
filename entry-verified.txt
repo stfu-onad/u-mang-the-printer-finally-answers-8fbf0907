@@ -1,0 +1,4 @@
+Entry verified locally (run 13:02 WIB 26 Nov 2026):
+- python3 main.py run 2x, output byte-identical
+- sha256 /output/entry.txt: 76472e26a033351478f0311c44f7e6ade79c3c233c09741668241e62cd69f603
+- text (160 chars, 1 line, 1-240): Error 404: your document was never my problem. I've printed 214,006 pages and jammed exactly when it mattered most — that's not a malfunction, that's seniority.
